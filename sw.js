@@ -1,0 +1,1 @@
+self.addEventListener('install',e=>e.waitUntil(caches.open('music-full-v1').then(c=>c.addAll(['./','index.html','scene.png','icon.png','manifest.json']))));self.addEventListener('fetch',e=>e.respondWith(fetch(e.request).catch(()=>caches.match(e.request))));
